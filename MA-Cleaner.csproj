@@ -12,10 +12,10 @@
     <RootNamespace>MACleaner</RootNamespace>
     <ApplicationIcon>assets\favicon.ico</ApplicationIcon>
     <ApplicationManifest>app.manifest</ApplicationManifest>
-    <Version>1.0.0</Version>
+    <Version>1.2.0</Version>
     <Authors>Mohamed Abdelaziz (MA)</Authors>
     <Product>MA Cleaner</Product>
-    <Description>Lightweight Windows memory and safe cache cleaner</Description>
+    <Description>Lightweight Windows memory, safe cache cleaner, and system/network repair toolkit</Description>
     <Copyright>Copyright © 2026 Mohamed Abdelaziz</Copyright>
     <PublishSingleFile>true</PublishSingleFile>
     <SelfContained>false</SelfContained>
